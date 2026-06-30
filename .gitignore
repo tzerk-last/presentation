@@ -1,0 +1,17 @@
+bin/
+obj/
+*.user
+.vs/
+*.suo
+*.userprefs
+TestResults/
+*.nupkg
+.env
+.env.*
+/publish/
+/artifacts/
+*.db
+*.db-shm
+*.db-wal
+.DS_Store
+Thumbs.db
